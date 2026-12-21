@@ -35,6 +35,7 @@ A curated list of practical **n8n** workflow templates, **Remote MCP** blueprint
 - [Auto Submit URL Mới Lên IndexNow (Bing / Yandex)](https://taivps.net/n8n-templates/gsc-indexnow-ping-automation) — Tự động ping API IndexNow ngay khi đăng bài mới.
 - [Kéo Tin RSS Mới Tự Động Đăng Kênh Telegram](https://taivps.net/n8n-templates/auto-post-telegram-fanpage-rss) — Lọc nội dung mới từ RSS/sitemap và đăng tóm tắt kèm link canonical.
 - [Theo Dõi Video Mới Đối Thủ TikTok / YouTube](https://taivps.net/n8n-templates/youtube-tiktok-competitor-tracker) — Cảnh báo khi kênh theo dõi ra video mới có lượt tương tác cao.
+- [Tra cứu trạng thái video Kling bằng mã tác vụ cũ](https://github.com/AceDataCloud/KlingN8N/blob/f47c2a0ea59a5f47ebef54de3aedd3c801a37cc7/examples/query-existing-task.json) — Workflow n8n chạy thủ công để lấy trạng thái hoặc video đã hoàn tất bằng mã tác vụ ban đầu. Cần node Kling Video và thông tin xác thực Ace Data Cloud.
 
 ## DevOps, Giám sát & Proxy
 
